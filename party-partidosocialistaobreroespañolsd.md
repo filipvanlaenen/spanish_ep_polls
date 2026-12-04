@@ -10,11 +10,11 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 28.7% | 26.0–32.2% | 25.2–34.1% | 24.6–34.8% | 23.4–35.5% |
-| [1 September–28 November 2026](2026-11-28-SocioMétrica.html) | SocioMétrica <br> El Español | 28.8% | N/A | N/A | N/A | N/A |
-| [20–28 November 2026](2026-11-28-SigmaDos.html) | Sigma Dos <br> RTVE | 28.8% | N/A | N/A | N/A | N/A |
-| [28 November 2026](2026-11-28-SWDemoscopia.html) | SW Demoscopia <br> La Séptima | 33.0% | N/A | N/A | N/A | N/A |
-| [18–28 November 2026](2026-11-28-GESOP.html) | GESOP <br> Prensa Ibérica | 29.6% | N/A | N/A | N/A | N/A |
+| N/A | [Poll Average](average.html) | 28.9% | 26.2–32.7% | 25.4–33.7% | 24.7–34.7% | 23.5–35.5% |
+| [1 September–28 November 2026](2026-11-28-SocioMétrica.html) | SocioMétrica <br> El Español | 28.8% | 28.2–29.4% | 28.1–29.6% | 27.9–29.7% | 27.6–30.0% |
+| [20–28 November 2026](2026-11-28-SigmaDos.html) | Sigma Dos <br> RTVE | 28.8% | 28.4–29.2% | 28.3–29.3% | 28.2–29.4% | 28.0–29.6% |
+| [28 November 2026](2026-11-28-SWDemoscopia.html) | SW Demoscopia <br> La Séptima | 33.0% | 32.5–33.5% | 32.4–33.6% | 32.3–33.7% | 32.0–34.0% |
+| [18–28 November 2026](2026-11-28-GESOP.html) | GESOP <br> Prensa Ibérica | 29.6% | 28.4–30.8% | 28.1–31.2% | 27.8–31.5% | 27.2–32.1% |
 | [25–27 November 2026](2026-11-27-GESOP.html) | GESOP <br> The Adelaide Review | 27.8% | 25.6–30.1% | 25.0–30.8% | 24.5–31.4% | 23.4–32.5% |
 | [24–26 November 2026](2026-11-26-GESOP.html) | GESOP <br> The Adelaide Review | 27.9% | 25.8–30.3% | 25.1–30.9% | 24.6–31.5% | 23.6–32.7% |
 | [23–25 November 2026](2026-11-25-GESOP.html) | GESOP <br> The Adelaide Review | 28.1% | 25.8–30.4% | 25.2–31.1% | 24.7–31.7% | 23.7–32.8% |
@@ -401,20 +401,20 @@ The following table shows the probability mass function per percentage block of 
 | 19.5–20.5% | 0% | 100% |  |
 | 20.5–21.5% | 0% | 100% |  |
 | 21.5–22.5% | 0.1% | 100% |  |
-| 22.5–23.5% | 0.5% | 99.9% |  |
-| 23.5–24.5% | 2% | 99.4% |  |
+| 22.5–23.5% | 0.4% | 99.9% |  |
+| 23.5–24.5% | 2% | 99.5% |  |
 | 24.5–25.5% | 4% | 98% |  |
-| 25.5–26.5% | 9% | 93% |  |
-| 26.5–27.5% | 15% | 84% |  |
-| 27.5–28.5% | 17% | 70% |  |
-| 28.5–29.5% | 18% | 52% | Median |
-| 29.5–30.5% | 13% | 35% |  |
-| 30.5–31.5% | 8% | 22% |  |
-| 31.5–32.5% | 5% | 14% |  |
-| 32.5–33.5% | 3% | 9% |  |
-| 33.5–34.5% | 2% | 6% |  |
-| 34.5–35.5% | 3% | 4% |  |
-| 35.5–36.5% | 0.5% | 0.5% |  |
+| 25.5–26.5% | 7% | 94% |  |
+| 26.5–27.5% | 12% | 87% |  |
+| 27.5–28.5% | 17% | 75% |  |
+| 28.5–29.5% | 22% | 57% | Median |
+| 29.5–30.5% | 12% | 35% |  |
+| 30.5–31.5% | 7% | 23% |  |
+| 31.5–32.5% | 5% | 16% |  |
+| 32.5–33.5% | 5% | 11% |  |
+| 33.5–34.5% | 2% | 5% |  |
+| 34.5–35.5% | 3% | 3% |  |
+| 35.5–36.5% | 0.4% | 0.4% |  |
 | 36.5–37.5% | 0% | 0% |  |
 
 
@@ -426,11 +426,11 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 20 | 18–23 | 17–24 | 17–25 | 16–25 |
-| [1 September–28 November 2026](2026-11-28-SocioMétrica.html) | SocioMétrica <br> El Español |  |  |  |  |  |
-| [20–28 November 2026](2026-11-28-SigmaDos.html) | Sigma Dos <br> RTVE |  |  |  |  |  |
-| [28 November 2026](2026-11-28-SWDemoscopia.html) | SW Demoscopia <br> La Séptima |  |  |  |  |  |
-| [18–28 November 2026](2026-11-28-GESOP.html) | GESOP <br> Prensa Ibérica |  |  |  |  |  |
+| N/A | [Poll Average](average.html) | 20 | 18–23 | 17–24 | 17–24 | 16–25 |
+| [1 September–28 November 2026](2026-11-28-SocioMétrica.html) | SocioMétrica <br> El Español | 20 | 19–20 | 19–20 | 19–20 | 18–20 |
+| [20–28 November 2026](2026-11-28-SigmaDos.html) | Sigma Dos <br> RTVE | 20 | 19–20 | 19–20 | 19–20 | 19–20 |
+| [28 November 2026](2026-11-28-SWDemoscopia.html) | SW Demoscopia <br> La Séptima | 24 | 23–24 | 23–24 | 23–24 | 23–24 |
+| [18–28 November 2026](2026-11-28-GESOP.html) | GESOP <br> Prensa Ibérica | 21 | 20–22 | 20–22 | 20–22 | 19–23 |
 | [25–27 November 2026](2026-11-27-GESOP.html) | GESOP <br> The Adelaide Review | 19 | 18–21 | 17–21 | 17–22 | 16–23 |
 | [24–26 November 2026](2026-11-26-GESOP.html) | GESOP <br> The Adelaide Review | 19 | 18–21 | 17–21 | 17–22 | 16–23 |
 | [23–25 November 2026](2026-11-25-GESOP.html) | GESOP <br> The Adelaide Review | 19 | 18–21 | 17–21 | 17–22 | 16–23 |
@@ -811,17 +811,17 @@ The following table shows the probability mass function per seat for the [poll a
 | 12 | 0% | 100% |  |
 | 13 | 0% | 100% |  |
 | 14 | 0% | 100% |  |
-| 15 | 0.3% | 100% |  |
-| 16 | 2% | 99.7% |  |
-| 17 | 5% | 98% |  |
-| 18 | 16% | 93% |  |
-| 19 | 19% | 78% |  |
-| 20 | 18% | 59% | Median |
-| 21 | 18% | 41% |  |
-| 22 | 10% | 23% |  |
-| 23 | 5% | 13% |  |
-| 24 | 5% | 7% |  |
-| 25 | 3% | 3% |  |
+| 15 | 0.2% | 100% |  |
+| 16 | 1.4% | 99.8% |  |
+| 17 | 4% | 98% |  |
+| 18 | 13% | 94% |  |
+| 19 | 18% | 81% |  |
+| 20 | 23% | 64% | Median |
+| 21 | 17% | 41% |  |
+| 22 | 9% | 24% |  |
+| 23 | 6% | 15% |  |
+| 24 | 6% | 9% |  |
+| 25 | 2% | 2% |  |
 | 26 | 0.1% | 0.1% |  |
 | 27 | 0% | 0% |  |
 
