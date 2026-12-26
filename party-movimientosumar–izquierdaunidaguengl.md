@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 4.0% | 3.1–5.1% | 2.9–5.5% | 2.7–5.8% | 2.4–6.5% |
+| N/A | [Poll Average](average.html) | 3.9% | 3.1–5.0% | 2.8–5.4% | 2.6–5.7% | 2.3–6.4% |
+| [16–18 December 2026](2026-12-18-TargetPoint.html) | Target Point <br> El Debate | 3.7% | 3.1–4.6% | 2.9–4.9% | 2.7–5.1% | 2.4–5.5% |
 | [1 September–28 November 2026](2026-11-28-SocioMétrica.html) | SocioMétrica <br> El Español | 3.8% | 3.5–4.0% | 3.5–4.1% | 3.4–4.2% | 3.3–4.3% |
 | [20–28 November 2026](2026-11-28-SigmaDos.html) | Sigma Dos <br> RTVE | 4.1% | 3.9–4.3% | 3.9–4.3% | 3.8–4.4% | 3.7–4.5% |
 | [28 November 2026](2026-11-28-SWDemoscopia.html) | SW Demoscopia <br> La Séptima | 4.0% | 3.8–4.2% | 3.7–4.3% | 3.7–4.3% | 3.6–4.4% |
@@ -380,12 +381,12 @@ The following table shows the probability mass function per percentage block of 
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 1.4% | 100% |  |
-| 2.5–3.5% | 25% | 98.6% |  |
-| 3.5–4.5% | 51% | 73% | Median |
-| 4.5–5.5% | 18% | 22% |  |
-| 5.5–6.5% | 4% | 5% |  |
-| 6.5–7.5% | 0.4% | 0.4% |  |
+| 1.5–2.5% | 2% | 100% |  |
+| 2.5–3.5% | 27% | 98% |  |
+| 3.5–4.5% | 52% | 72% | Median |
+| 4.5–5.5% | 16% | 20% |  |
+| 5.5–6.5% | 3% | 3% |  |
+| 6.5–7.5% | 0.3% | 0.3% |  |
 | 7.5–8.5% | 0% | 0% |  |
 
 
@@ -397,7 +398,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 3 | 2–3 | 2–4 | 2–4 | 1–5 |
+| N/A | [Poll Average](average.html) | 2 | 2–3 | 2–4 | 2–4 | 1–5 |
+| [16–18 December 2026](2026-12-18-TargetPoint.html) | Target Point <br> El Debate | 3 | 2–3 | 2–3 | 2–4 | 1–4 |
 | [1 September–28 November 2026](2026-11-28-SocioMétrica.html) | SocioMétrica <br> El Español | 2 | 2 | 2–3 | 2–3 | 2–3 |
 | [20–28 November 2026](2026-11-28-SigmaDos.html) | Sigma Dos <br> RTVE | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
 | [28 November 2026](2026-11-28-SWDemoscopia.html) | SW Demoscopia <br> La Séptima | 3 | 2–3 | 2–3 | 2–3 | 2–3 |
@@ -769,10 +771,10 @@ The following table shows the probability mass function per seat for the [poll a
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 2% | 100% |  |
-| 2 | 46% | 98% |  |
-| 3 | 43% | 52% | Median |
-| 4 | 9% | 9% |  |
-| 5 | 0.5% | 0.6% |  |
+| 2 | 48% | 98% | Median |
+| 3 | 42% | 49% |  |
+| 4 | 7% | 8% |  |
+| 5 | 0.5% | 0.5% |  |
 | 6 | 0% | 0% |  |
 
 

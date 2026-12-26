@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 17.7% | 15.7–20.2% | 15.3–20.9% | 15.0–21.5% | 14.4–22.6% |
+| N/A | [Poll Average](average.html) | 17.6% | 15.6–20.0% | 15.2–20.7% | 14.9–21.3% | 14.1–22.5% |
+| [16–18 December 2026](2026-12-18-TargetPoint.html) | Target Point <br> El Debate | 15.7% | 14.4–17.3% | 14.0–17.7% | 13.6–18.1% | 13.0–18.9% |
 | [1 September–28 November 2026](2026-11-28-SocioMétrica.html) | SocioMétrica <br> El Español | 16.9% | 16.4–17.4% | 16.3–17.5% | 16.2–17.6% | 15.9–17.9% |
 | [20–28 November 2026](2026-11-28-SigmaDos.html) | Sigma Dos <br> RTVE | 16.2% | 15.9–16.6% | 15.8–16.6% | 15.7–16.7% | 15.5–16.9% |
 | [28 November 2026](2026-11-28-SWDemoscopia.html) | SW Demoscopia <br> La Séptima | 15.3% | 14.9–15.7% | 14.8–15.8% | 14.7–15.9% | 14.6–16.1% |
@@ -391,17 +392,17 @@ The following table shows the probability mass function per percentage block of 
 | 9.5–10.5% | 0% | 100% |  |
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
-| 12.5–13.5% | 0.1% | 100% |  |
-| 13.5–14.5% | 0.6% | 99.9% |  |
-| 14.5–15.5% | 7% | 99.3% |  |
-| 15.5–16.5% | 17% | 92% |  |
-| 16.5–17.5% | 21% | 75% |  |
-| 17.5–18.5% | 20% | 54% | Median |
-| 18.5–19.5% | 16% | 34% |  |
-| 19.5–20.5% | 11% | 18% |  |
-| 20.5–21.5% | 5% | 7% |  |
-| 21.5–22.5% | 2% | 2% |  |
-| 22.5–23.5% | 0.4% | 0.5% |  |
+| 12.5–13.5% | 0.2% | 100% |  |
+| 13.5–14.5% | 1.1% | 99.8% |  |
+| 14.5–15.5% | 8% | 98.7% |  |
+| 15.5–16.5% | 17% | 90% |  |
+| 16.5–17.5% | 24% | 74% |  |
+| 17.5–18.5% | 21% | 50% | Median |
+| 18.5–19.5% | 15% | 29% |  |
+| 19.5–20.5% | 8% | 14% |  |
+| 20.5–21.5% | 4% | 6% |  |
+| 21.5–22.5% | 1.4% | 2% |  |
+| 22.5–23.5% | 0.4% | 0.4% |  |
 | 23.5–24.5% | 0.1% | 0.1% |  |
 | 24.5–25.5% | 0% | 0% |  |
 
@@ -414,7 +415,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 12 | 11–14 | 10–14 | 10–14 | 10–15 |
+| N/A | [Poll Average](average.html) | 12 | 11–14 | 11–14 | 10–14 | 10–15 |
+| [16–18 December 2026](2026-12-18-TargetPoint.html) | Target Point <br> El Debate | 11 | 10–12 | 10–13 | 10–13 | 9–13 |
 | [1 September–28 November 2026](2026-11-28-SocioMétrica.html) | SocioMétrica <br> El Español | 11 | 11 | 11–12 | 11–12 | 11–12 |
 | [20–28 November 2026](2026-11-28-SigmaDos.html) | Sigma Dos <br> RTVE | 11 | 11 | 11 | 11 | 10–11 |
 | [28 November 2026](2026-11-28-SWDemoscopia.html) | SW Demoscopia <br> La Séptima | 11 | 10–11 | 10–11 | 10–11 | 10–11 |
@@ -793,13 +795,13 @@ The following table shows the probability mass function per seat for the [poll a
 | 6 | 0% | 100% |  |
 | 7 | 0% | 100% |  |
 | 8 | 0% | 100% |  |
-| 9 | 0.1% | 100% |  |
-| 10 | 5% | 99.9% |  |
-| 11 | 27% | 94% |  |
-| 12 | 27% | 67% | Median |
-| 13 | 27% | 40% |  |
-| 14 | 11% | 13% |  |
-| 15 | 2% | 2% |  |
+| 9 | 0.2% | 100% |  |
+| 10 | 5% | 99.8% |  |
+| 11 | 30% | 95% |  |
+| 12 | 30% | 65% | Median |
+| 13 | 23% | 35% |  |
+| 14 | 10% | 12% |  |
+| 15 | 1.5% | 2% |  |
 | 16 | 0.2% | 0.2% |  |
 | 17 | 0% | 0% |  |
 
